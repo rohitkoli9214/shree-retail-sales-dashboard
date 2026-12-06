@@ -30,7 +30,7 @@ Six KPI cards (total sales, total profit, orders, average order value, top city,
 - **Laptops carry the business.** 24 orders (about 12%) brought in 43% of sales. Great when it works, risky when it does not.
 - **March was weak** because there was not a single Laptop order that month. Sales were Rs 3.5 lakh, the lowest of the year.
 - **September rests on one city.** Best month at Rs 11.25 lakh, but Jaipur made up 49% of it.
-- **Keyboards and Mouse sell a lot but earn little.** 88 orders (about 43%) for under 10% of sales, but with the best margins (about 34% on Mouse, 31% on Keyboard). Bundling with Laptop or Desktop seems worth trying.
+- **Keyboards and Mouse sell a lot but earn little in rupees.** 88 orders (about 43%) for under 10% of sales, but with the best margins (about 34% on Mouse, 31% on Keyboard). Bundling with Laptop or Desktop seems worth trying.
 - **Sales almost halved from June to July** (Rs 10.65 lakh to Rs 5.40 lakh), mainly Laptop and Desktop orders in Surat and Jaipur.
 - **Collection rate is 75%.** About Rs 12 lakh pending, Rs 7.7 lakh overdue.
 - **Five of eight cities missed target.** Overall the company reached about 100.7% of target.
