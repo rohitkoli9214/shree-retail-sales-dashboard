@@ -44,6 +44,5 @@ Six KPI cards (total sales, total profit, orders, average order value, top city,
 
 ## Files
 - [Download the Excel workbook](Shree_Retail_Sales_2026_Analysis.xlsx) (raw sheet, cleaned table, pivot sheet, dashboard)
-- [Project README (PDF)](Shree_Retail_Sales_Dashboard_README.pdf)
 - [Raw messy dataset] (https://github.com/rohitkoli9214/shree-retail-sales-dashboard/blob/main/Shree_Retail_Sales_Raw_Data.xlsx)
 > Download the workbook and open it in desktop Excel. Slicers and the timeline work only in desktop Excel.
